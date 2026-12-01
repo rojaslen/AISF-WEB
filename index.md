@@ -32,6 +32,7 @@ nav_order: 1
 - [Appendix 5: Ruxpin Retrofit](/apx05)
 - [Appendix 6: F-Series Training and Instrument Development](/apx06)
 - [Appendix 7: AISE and AIST: Building Framework Instrumentation](/apx07)
+- [Appendix 8: HMG: Homegrown Models on Consumer Hardware](/apx08)
 
 </nav>
 <a name="preface"></a>
