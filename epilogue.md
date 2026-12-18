@@ -180,7 +180,7 @@ Supporting research, technical detail, and downloadable software are in the appe
 
 [^Fb]: AKCP. "Data Center Water Usage Effectiveness (WUE)." 2021. [https://www.akcp.com/index.php/2021/01/14/data-center-water-usage-effectiveness-wue/](https://www.akcp.com/index.php/2021/01/14/data-center-water-usage-effectiveness-wue/){: target="_blank" rel="noopener noreferrer" }
 
-[^Fc]: FisherMap. "Caesar Creek Lake, OH -- Depth Map." [https://usa.fishermap.org/depth-map/caesar-creek-lake-oh/](https://usa.fishermap.org/depth-map/caesar-creek-lake-oh/){: target="_blank" rel="noopener noreferrer" } Ohio Department of Natural Resources -- "Caesar Creek State Park." [https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/caesar-creek-state-park](https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/caesar-creek-state-park){: target="_blank" rel="noopener noreferrer" }
+[^Fc]: Ohio Department of Natural Resources -- "Caesar Creek State Park." [https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/caesar-creek-state-park](https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/caesar-creek-state-park){: target="_blank" rel="noopener noreferrer" } FisherMap. "Caesar Creek Lake, OH -- Depth Map." [https://usa.fishermap.org/depth-map/caesar-creek-lake-oh/](https://usa.fishermap.org/depth-map/caesar-creek-lake-oh/){: target="_blank" rel="noopener noreferrer" }
 
 [^Fd]: Anthropic. "Results from first Anthropic Public Record." 2025. [https://www.anthropic.com/news/anthropic-public-record](https://www.anthropic.com/news/anthropic-public-record){: target="_blank" rel="noopener noreferrer" } Nationally representative online survey of 51,993 U.S. adults (16+); fieldwork by YouGov, November 1 to December 11, 2025; weighted to U.S. Census benchmarks.
 
